@@ -1,0 +1,14 @@
+.next
+node_modules
+coverage
+dist
+*.log
+*.tsbuildinfo
+.DS_Store
+data/*.sqlite
+data/*.sqlite-*
+data/artifacts/
+data/lianjia-storage-state.json
+.env.local
+playwright-report
+test-results
